@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jochebed Yaa Dufie Ofori - About Me</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e0c8db;
+      color: #4e0328;
+      margin: 36px;
+      line-height: 1.6;
+    }
+
+    .box {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: #070707;
+      border: 1px solid #0a0809;
+      padding: 28px;
+    }
+
+    h1 {
+      color: #7a0472;
+      margin-top: 0;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      color: #5e0546;
+      border-bottom: 1px solid #6b0545;
+      padding-bottom: 4px;
+      margin-top: 24px;
+    }
+
+    .car-photo {
+      width: 100%;
+      max-width: 460px;
+      height: auto;
+      border: 1px solid #5f0357;
+      margin-top: 10px;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #6c0654;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      margin-bottom: 4px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      max-width: 460px;
+      padding: 8px;
+      border: 1px solid #921481;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 14px;
+      padding: 10px 18px;
+      background-color: #86054e;
+      color: #5e042e;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #7a2136;
+    }
+
+    .comment-note {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #2d041b;
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding-top: 12px;
+      border-top: 1px solid #94095c;
+      font-size: 14px;
+      color: #820b6c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Jochebed Yaa Dufie Ofori</h1>
+    <p><strong>Program:</strong> Biomedical Engineering | <strong>Level:</strong> Beginner Web Learner</p>
+
+    <h2>About Me</h2>
+    <p>
+      Hi, I am <strong>Jochebed Yaa Dufie Ofori</strong>, a Biomedical Engineering student
+      learning HTML and CSS from the ground up. I like understanding how things work—from
+      medical technology to how a simple web page is built with tags.
+    </p>
+    <p>
+      Outside of classwork, I really love cars—their design, movement, and engineering.
+      Adding a car picture and a comment box to my first site makes it feel personal
+      instead of just a plain practice page.
+    </p>
+
+    <h2>Cars I Love</h2>
+    <img class="car-photo" src="car.jpg" alt="A car driving on a road">
+    <p class="caption">
+      Save a car image in the same folder as this HTML file and name it <code>car.jpg</code> (or update <code>src</code> to your image link).
+    </p>
+
+    <h2>A Few Quick Facts</h2>
+    <ul>
+      <li>Studying Biomedical Engineering and exploring beginner HTML and CSS</li>
+      <li>Enjoying clean layouts, readable text, and simple styling</li>
+      <li>Building my first personal page step by step</li>
+    </ul>
+
+    <h2>Leave a Comment</h2>
+    <p>Have a note or tip for my first web page? Write it below:</p>
+
+    <form onsubmit="showMessage(event)">
+      <label for="visitor-name">Your Name</label>
+      <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required>
+
+      <label for="visitor-comment">Your Comment</label>
+      <textarea id="visitor-comment" name="visitor-comment" rows="4" placeholder="Write your comment here..." required></textarea>
+
+      <button type="submit">Send Comment</button>
+    </form>
+
+    <p id="status-message" class="comment-note"></p>
+
+    <p class="footer">
+      Jochebed Yaa Dufie Ofori &bull; Biomedical Engineering &bull; Beginner HTML &amp; CSS
+    </p>
+  </div>
+
+  <script>
+    function showMessage(event) {
+      event.preventDefault();
+      var name = document.getElementById("visitor-name").value;
+      document.getElementById("status-message").textContent =
+        "Thanks, " + name + "! Your comment form worked on this page (adding a backend or service like Formspree saves comments permanently).";
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
